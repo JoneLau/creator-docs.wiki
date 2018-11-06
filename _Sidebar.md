@@ -1,8 +1,8 @@
 **Label instructions**
 1. Engine
-* asset-system (Includes resource loading, custom resource format, and built-in resource)
-* event-system (Includes the entire engine event)
-* animation-system (Includes all links related to animation)
+* asset-system
+* event-system
+* animation-system
 * material-system
 * physical-system
 * partical-system
