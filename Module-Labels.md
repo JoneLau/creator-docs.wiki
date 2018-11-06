@@ -13,9 +13,3 @@
 * hierachy
 * scene
 * assetDB
-
-Three or more...
-
----
-
-em
