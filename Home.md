@@ -1,3 +1,3 @@
 Welcome to the creator-docs wiki!
 # Structure
-[engine](https://github.com/JoneLau/creator-docs/wiki/label:engine)
+[engine](https://github.com/JoneLau/creator-docs/wiki/Lable:engine)
