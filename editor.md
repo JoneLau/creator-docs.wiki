@@ -1,3 +1,0 @@
-**engine**
-*[animation]
-*[partical]
