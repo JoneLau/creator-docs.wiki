@@ -1,4 +1,3 @@
-**Label instructions**
 1. Engine
 * [asset-system]
 * [event-system]
